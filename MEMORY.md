@@ -43,3 +43,22 @@
 
 **Microsite status:** the user asked for the full microsite, then asked about using the funnel plugin (CartFlows/FunnelKit). Options put to the user: 1) custom plugin only (recommended), 2) hybrid (custom picker + funnel plugin), 3) funnel plugin only (not workable with one product per date). **Waiting on the user's choice.**
 Product data found: location = product tag (Dublin, Cork, Drumcronda Dublin, Galway, Limerick, Waterford); date = "Course date: dd-mm-yyyy" in the short description; venue = "Location: …" text. Safe Pass categories: safe-pass (Dublin/Cork), safe-pass-galway, safe-pass-limerick, safe-pass-waterford. Manual Handling (category 38) exists for Dublin and Cork only. Data issues: 1 Limerick-category product is tagged Waterford; 12 Safe Pass products have no tag (some "On-Site" private courses).
+
+## 2026-12-18 – Decision: build the booking microsite as a custom plugin (option 1)
+**Decided:** custom WordPress plugin `ehs-safe-pass-booking/` (zip in `dist/`). Flow: Location → Date → People, add-ons (photo, S.A.E.) and Manual Handling offer → the existing WooCommerce checkout. Runs on page `/safe-pass-book/` with its own minimal template. The Meta ads point at it (`?location=` for area-targeted ads).
+- Reads the existing products live: location from the product tag, date from "Course date:" in the short description. Adds items to the normal basket through admin-ajax, and every ID is checked against what the funnel offers.
+- Hidden from Google (wp_robots + Yoast filters, removed from the Yoast sitemap). `/safe-pass-training/` stays unchanged for SEO.
+- This supersedes the static ad-page block (`safe-pass-landing/ad-page/`) as the ad destination. That block stays as a fallback if the plugin is not installed.
+**Why:** the user wants one integrated basket and minimal disruption. A custom plugin touches only Safe Pass products and keeps one stock count per course.
+**Rejected:**
+- CartFlows/FunnelKit only: can't do location → date picking with one product per date.
+- Hybrid: paid licence, two systems to maintain, and it changes the checkout.
+- Separate WordPress install: splits stock.
+**Defaults chosen without confirmation (flag to the user):**
+- Live prices shown inside the funnel.
+- Manual Handling offer = the next 6 in-stock dates at the same location, same number of people.
+- Maximum 10 people per booking.
+- Same-day dates hidden.
+- S.A.E. hidden until a product is created and its ID entered.
+- No nonce on add-to-basket (pages may be cached; same as WooCommerce's ?add-to-cart=).
+**Not tested:** Avada, Yoast, CookieYes, Fast Cart, Product Table PRO, WooPayments, Facebook for WooCommerce. Must test on staging.
