@@ -20,3 +20,20 @@
 - Likely approach: embed the existing per-location tables (limited to the next ~5 dates) in Avada tabs on the landing page. Needs wp-admin access to confirm the shortcode options. Not verified.
 
 **Spotted, not acted on:** the live page says Dublin Northside is "coming soon", but Drumcondra (Dublin 9) Safe Pass dates are already on sale.
+
+## 2026-12-18 – Update: split the search page from the ad page (supersedes the "remove content" part above)
+
+**Decided:** Option 1, a separate page for each channel.
+- `/safe-pass-training/` stays **unchanged**, all SEO content included. Google traffic keeps landing there.
+- A new page, `/safe-pass-book/`, is used **only** by Meta ads: funnel-only content, hidden from Google via Yoast `noindex`, not in any menu or the sitemap.
+- Build files: `safe-pass-landing/ad-page/ad-page-block.html` (paste into an Avada Code Block, styles scoped to `.sp-ad`), `preview.html` and its screenshots, and `BUILD-CHECKLIST.md`.
+- `safe-pass-landing/mockup-option-a.html` is superseded by the ad page and kept for reference.
+
+**Why:** the user confirmed Google SEO is vital for `/safe-pass-training/`. Removing its content (the earlier decision) would hurt its ranking.
+
+**Rejected:**
+- One page whose content changes by channel (reading the link's tracking tags or the referring site): Cloudflare or page caching can serve the wrong version, and it's harder to test and measure.
+- Keeping everything on one page with the funnel on top: workable, but mixes the two goals. The separate ad page can later grow into the booking microsite.
+- Microsite (location → date → photo/S.A.E. add-ons → Manual Handling offer → checkout): discussed, still undecided. Recommended approach: a custom plugin on the existing WordPress (fallback: CartFlows/FunnelKit). A separate WordPress install was ruled out because it splits stock. Open questions: staging site and WordPress owner, S.A.E. price, Manual Handling offer rules, where the PPS number is collected.
+
+**Site facts found:** Yoast SEO v29, Avada child theme, CookieYes (cookie-law-info), Facebook for WooCommerce, WooPayments, Fast Cart, Product Table PRO. A "Passport Sized Photo" product exists (id 10558, €5). No S.A.E. product found. 53 Manual Handling products (category 38). WooCommerce Store API cart is publicly reachable.
