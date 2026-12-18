@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PREVIEW – Safe Pass ad page</title>
+<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.bar{background:#222;color:#fff;font-size:13px;text-align:center;padding:6px}.hdr{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #e2e2e2;font-weight:700}.hdr small{display:block;font-weight:400;font-size:11px;color:#5b6166}</style></head><body>
+<div class="bar">PREVIEW: the block below is what gets pasted into WordPress. Header shown here is a stand-in for the site header.</div>
+<div class="hdr"><div>EHS International<small>Founded by Chris Mee</small></div><div>☰</div></div>
+<!-- EHS Safe Pass – Meta ad landing block. Paste into an Avada "Code Block" element (or a WordPress "Custom HTML" block).
+     All styles are scoped to .sp-ad so nothing else on the site is affected. -->
+<style>
+.sp-ad{--sp-o1:#fd8439;--sp-o2:#f2622e;--sp-ink:#141617;--sp-muted:#5b6166;--sp-bg:#f7f7f7;max-width:1100px;margin:0 auto;padding:16px 16px 28px;color:var(--sp-ink);line-height:1.5;text-align:center}
+.sp-ad *{box-sizing:border-box}
+.sp-ad h1{font-size:clamp(24px,5vw,36px);line-height:1.2;margin:0 0 6px;color:var(--sp-ink)}
+.sp-ad .sp-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;list-style:none;margin:0 0 14px;padding:0;font-size:14px;color:var(--sp-muted)}
+.sp-ad .sp-facts li{margin:0}
+.sp-ad .sp-facts li:before{content:"\2713\00a0";color:var(--sp-o2);font-weight:700}
+.sp-ad .sp-pick{font-weight:600;margin:0 0 10px}
+.sp-ad .sp-locs{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:700px){.sp-ad .sp-locs{grid-template-columns:repeat(5,1fr)}}
+.sp-ad a.sp-loc{display:flex;align-items:center;gap:8px;min-height:56px;padding:14px 18px;border-radius:8px;background:linear-gradient(90deg,var(--sp-o1),var(--sp-o2));color:#fff!important;text-decoration:none!important}
+.sp-ad a.sp-loc:hover,.sp-ad a.sp-loc:focus{filter:brightness(1.06)}
+.sp-ad .sp-city{font-size:19px;font-weight:700;letter-spacing:.3px}
+.sp-ad .sp-arrow{font-size:20px;margin-left:auto}
+.sp-ad .sp-reassure{font-size:13px;color:var(--sp-muted);margin:10px 0 0}
+.sp-ad .sp-need{background:var(--sp-bg);border-left:4px solid var(--sp-o1);border-radius:4px;padding:10px 12px;margin:18px 0 0;font-size:14px;text-align:left}
+.sp-ad .sp-group{font-size:14px;margin:12px 0 0}
+.sp-ad .sp-group a{color:var(--sp-o2);font-weight:600}
+</style>
+<div class="sp-ad">
+  <h1>Book Your SOLAS Safe Pass Course</h1>
+  <ul class="sp-facts">
+    <li>1 day</li>
+    <li>All-inclusive fee</li>
+    <li>Card valid 4 years</li>
+    <li>Free parking</li>
+  </ul>
+  <p class="sp-pick">Choose your location to see dates:</p>
+  <nav class="sp-locs" aria-label="Choose a location">
+    <a class="sp-loc" href="https://www.ehsinternational.com/safe-pass-training-dublin/"><span class="sp-city">DUBLIN</span><span class="sp-arrow" aria-hidden="true">›</span></a>
+    <a class="sp-loc" href="https://www.ehsinternational.com/safe-pass-training-cork/"><span class="sp-city">CORK</span><span class="sp-arrow" aria-hidden="true">›</span></a>
+    <a class="sp-loc" href="https://www.ehsinternational.com/safe-pass-training-galway/"><span class="sp-city">GALWAY</span><span class="sp-arrow" aria-hidden="true">›</span></a>
+    <a class="sp-loc" href="https://www.ehsinternational.com/safe-pass-courses-limerick/"><span class="sp-city">LIMERICK</span><span class="sp-arrow" aria-hidden="true">›</span></a>
+    <a class="sp-loc" href="https://www.ehsinternational.com/safe-pass-training-waterford/"><span class="sp-city">WATERFORD</span><span class="sp-arrow" aria-hidden="true">›</span></a>
+  </nav>
+  <p class="sp-reassure">Book and pay online any time, day or night. Over 20 years delivering Safe Pass in Ireland.</p>
+  <p class="sp-need"><strong>You'll need:</strong> an Irish PPS number (UK attendees: National Insurance Number with proof, e.g. a payslip). Minimum age 16.</p>
+  <p class="sp-group">Booking a <strong>group</strong>? Call Dublin <a href="tel:+35319058899">01-905 8899</a> or Cork <a href="tel:+353212066006">021 206 6006</a>.</p>
+</div>
+
+</body></html>
