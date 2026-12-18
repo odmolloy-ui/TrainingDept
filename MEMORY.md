@@ -37,3 +37,9 @@
 - Microsite (location → date → photo/S.A.E. add-ons → Manual Handling offer → checkout): discussed, still undecided. Recommended approach: a custom plugin on the existing WordPress (fallback: CartFlows/FunnelKit). A separate WordPress install was ruled out because it splits stock. Open questions: staging site and WordPress owner, S.A.E. price, Manual Handling offer rules, where the PPS number is collected.
 
 **Site facts found:** Yoast SEO v29, Avada child theme, CookieYes (cookie-law-info), Facebook for WooCommerce, WooPayments, Fast Cart, Product Table PRO. A "Passport Sized Photo" product exists (id 10558, €5). No S.A.E. product found. 53 Manual Handling products (category 38). WooCommerce Store API cart is publicly reachable.
+
+## 2026-12-18 – Update: no prices on the ad page
+**Decided:** remove all prices from the Meta-ad page (location buttons and fact line). **Why:** user instruction. Prices typed into the page go stale; WooCommerce shows the real price on the location pages and at checkout. **Rejected:** typed-in prices.
+
+**Microsite status:** the user asked for the full microsite, then asked about using the funnel plugin (CartFlows/FunnelKit). Options put to the user: 1) custom plugin only (recommended), 2) hybrid (custom picker + funnel plugin), 3) funnel plugin only (not workable with one product per date). **Waiting on the user's choice.**
+Product data found: location = product tag (Dublin, Cork, Drumcronda Dublin, Galway, Limerick, Waterford); date = "Course date: dd-mm-yyyy" in the short description; venue = "Location: …" text. Safe Pass categories: safe-pass (Dublin/Cork), safe-pass-galway, safe-pass-limerick, safe-pass-waterford. Manual Handling (category 38) exists for Dublin and Cork only. Data issues: 1 Limerick-category product is tagged Waterford; 12 Safe Pass products have no tag (some "On-Site" private courses).

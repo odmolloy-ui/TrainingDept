@@ -39,5 +39,5 @@ Estimated time: 30–45 minutes for someone with WordPress admin access.
 The cookie popup covers most of the first screen on phones. In **CookieYes (cookie-law-info) → Cookie Banner → Layout**, switching to a slim bottom bar fixes this. **This setting applies to the whole site**, not only this page, so it's a separate decision.
 
 ## Not in this build
-- Prices are typed into the block (€149 Dublin/Cork, €139 Galway/Limerick/Waterford). **If prices change, update the block.**
+- No prices on this page (user decision): prices appear on the location pages and at checkout, taken from WooCommerce.
 - No dates on this page (that was Option B). The microsite with dates, add-ons and the Manual Handling offer is a separate project, still to be decided.
