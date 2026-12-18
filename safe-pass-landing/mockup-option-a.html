@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOCK-UP – Safe Pass landing page (Option A)</title>
+<style>
+  :root { --orange:#fd8439; --orange-dark:#f2622e; --ink:#141617; --muted:#5b6166; --line:#e2e2e2; --bg:#f7f7f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); line-height:1.5; }
+  .mock-note { background:#222; color:#fff; font-size:13px; text-align:center; padding:6px 10px; }
+  header.site { display:flex; align-items:center; justify-content:space-between; padding:10px 16px; border-bottom:1px solid var(--line); }
+  header.site .logo { font-weight:700; font-size:18px; }
+  header.site .logo small { display:block; font-weight:400; font-size:11px; color:var(--muted); }
+  header.site .menu { font-size:24px; color:var(--muted); }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 16px; }
+
+  /* Above the fold: headline + location buttons */
+  .hero { padding:20px 0 8px; text-align:center; }
+  .hero h1 { font-size:clamp(24px, 5vw, 36px); margin:0 0 6px; line-height:1.2; }
+  .facts { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 14px; font-size:14px; color:var(--muted); margin:0 0 14px; padding:0; list-style:none; }
+  .facts li::before { content:"✓ "; color:var(--orange-dark); font-weight:700; }
+  .pick { font-weight:600; margin:0 0 10px; }
+  .locations { display:grid; grid-template-columns:1fr; gap:10px; }
+  @media (min-width:700px) { .locations { grid-template-columns:repeat(5, 1fr); } }
+  .loc { display:flex; align-items:center; justify-content:space-between; gap:8px; text-decoration:none; color:#fff;
+         background:linear-gradient(90deg, var(--orange), var(--orange-dark)); border-radius:8px; padding:14px 18px; min-height:56px; }
+  @media (min-width:700px) { .loc { flex-direction:column; justify-content:center; text-align:center; padding:16px 10px; } }
+  .loc .city { font-size:19px; font-weight:700; letter-spacing:.3px; }
+  .loc .price { font-size:15px; opacity:.95; margin-left:auto; }
+  @media (min-width:700px) { .loc .price { margin-left:0; } }
+  .loc .arrow { font-size:20px; }
+  @media (min-width:700px) { .loc .arrow { display:none; } }
+  .reassure { font-size:13px; color:var(--muted); text-align:center; margin:10px 0 0; }
+
+  /* Below the fold */
+  .need { background:var(--bg); border-left:4px solid var(--orange); padding:10px 12px; font-size:14px; margin:18px 0 0; border-radius:4px; }
+  .notice { background:var(--bg); border-left:4px solid var(--orange); padding:12px 14px; font-size:14px; margin:22px 0 0; border-radius:4px; }
+  .private { margin:12px 0 0; font-size:14px; text-align:center; }
+  .private a { color:var(--orange-dark); font-weight:600; }
+  section.block { margin:28px 0 0; }
+  section.block h2 { font-size:20px; margin:0 0 8px; }
+  section.block ul { margin:0; padding-left:20px; }
+  section.block li { margin:3px 0; }
+  details { border-bottom:1px solid var(--line); padding:10px 0; }
+  details summary { cursor:pointer; font-weight:600; }
+  details p { margin:8px 0 0; color:#333; }
+  footer { margin:40px 0 0; padding:18px 16px; background:#161719; color:#bbb; font-size:13px; text-align:center; }
+
+  /* Cookie notice as a slim bottom bar instead of a box over the buttons */
+  .cookie { position:sticky; bottom:0; background:#fff; border-top:1px solid var(--line); box-shadow:0 -2px 8px rgba(0,0,0,.06);
+            display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 12px; padding:8px 12px; font-size:12px; }
+  .cookie button { font:inherit; padding:6px 12px; border-radius:4px; border:1px solid #1e88d6; background:#fff; color:#1e88d6; }
+  .cookie button.primary { background:#1e88d6; color:#fff; }
+</style>
+</head>
+<body>
+<div class="mock-note">MOCK-UP: Option A layout for review. Not the live site.</div>
+
+<header class="site">
+  <div class="logo">EHS International<small>Founded by Chris Mee</small></div>
+  <div class="menu" aria-hidden="true">☰</div>
+</header>
+
+<main class="wrap">
+  <!-- 1. Above the fold: no banner image, location choice is the first thing users see -->
+  <div class="hero">
+    <h1>Book Your SOLAS Safe Pass Course</h1>
+    <ul class="facts">
+      <li>1 day</li>
+      <li>From €139 all-inclusive</li>
+      <li>Card valid 4 years</li>
+      <li>Free parking</li>
+    </ul>
+    <p class="pick">Choose your location to see dates:</p>
+    <nav class="locations" aria-label="Choose a location">
+      <a class="loc" href="https://www.ehsinternational.com/safe-pass-training-dublin/"><span class="city">DUBLIN</span><span class="price">€149</span><span class="arrow">›</span></a>
+      <a class="loc" href="https://www.ehsinternational.com/safe-pass-training-cork/"><span class="city">CORK</span><span class="price">€149</span><span class="arrow">›</span></a>
+      <a class="loc" href="https://www.ehsinternational.com/safe-pass-training-galway/"><span class="city">GALWAY</span><span class="price">€139</span><span class="arrow">›</span></a>
+      <a class="loc" href="https://www.ehsinternational.com/safe-pass-courses-limerick/"><span class="city">LIMERICK</span><span class="price">€139</span><span class="arrow">›</span></a>
+      <a class="loc" href="https://www.ehsinternational.com/safe-pass-training-waterford/"><span class="city">WATERFORD</span><span class="price">€139</span><span class="arrow">›</span></a>
+    </nav>
+    <p class="reassure">Book and pay online any time, day or night. Over 20 years delivering Safe Pass in Ireland.</p>
+  </div>
+
+  <!-- 2. Only what stops a wrong booking. Course details, key info and FAQ removed: funnelling only -->
+  <p class="need"><strong>You'll need:</strong> an Irish PPS number (UK attendees: National Insurance Number with proof, e.g. a payslip). Minimum age 16.</p>
+  <p class="private">Booking a <strong>group</strong>? Call Dublin <a href="tel:+35319058899">01-905 8899</a> or Cork <a href="tel:+353212066006">021 206 6006</a>.</p>
+</main>
+
+<footer style="margin-top:28px">Copyright © 2026 EHS International – All Rights Reserved. · Terms of Use | Privacy Statement</footer>
+
+<div class="cookie">Our website uses cookies to improve your experience.
+  <button>Customize</button><button>Reject All</button><button class="primary">Accept All</button></div>
+</body>
+</html>
